@@ -938,7 +938,7 @@
         }
       ]
     },
-{
+    {
       "ByteIndex": 1,
       "BitIndex": 0,
       "ConditionLogic": "",
@@ -977,12 +977,22 @@
     {
       "ByteIndex": 1,
       "BitIndex": 3,
-      "ConditionLogic": "",
+      "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/backcourse_status",
-          "ConditionValue": ">=1",
-          "ConditionIsCustom": false
+          "Condition": "Rotate/aircraft/systems/reverser_door_pos_ratio:0",
+          "ConditionValue": "=1.0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/reverser_door_pos_ratio:1",
+          "ConditionValue": "=1.0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/reverser_door_pos_ratio:2",
+          "ConditionValue": "=1.0",
+          "ConditionIsCustom": true
         }
       ]
     },
@@ -998,7 +1008,7 @@
         }
       ]
     },
-{
+    {
       "ByteIndex": 1,
       "BitIndex": 5,
       "ConditionLogic": "",
@@ -1022,7 +1032,7 @@
         }
       ]
     },
-{
+    {
       "ByteIndex": 1,
       "BitIndex": 7,
       "ConditionLogic": "",
