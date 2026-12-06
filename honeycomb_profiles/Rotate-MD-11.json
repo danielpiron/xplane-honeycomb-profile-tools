@@ -1022,15 +1022,15 @@
         }
       ]
     },
-    {
+{
       "ByteIndex": 1,
       "BitIndex": 7,
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/servos_on",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "Condition": "Rotate/aircraft/systems/instr_fma_ap_status_ctnt:0",
+          "ConditionValue": "!=4",
+          "ConditionIsCustom": true
         }
       ]
     },
