@@ -29,8 +29,112 @@
     },
     {
       "ButtonNumber": 5,
-      "PressEvent": [],
-      "ReleaseEvent": []
+      "PressEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "FGS_PUSH",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_hdg_mode_sel",
+              "Value": "1",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "HDG",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_alt_mode_sel",
+              "Value": "1",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_spd_sel_mode",
+              "Value": "1",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
+              "ConditionIsCustom": true
+            }
+          ],
+          "Repeat": 0
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "FGS_PUSH_RELEASE",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_hdg_mode_sel",
+              "Value": "0",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "HDG",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_alt_mode_sel",
+              "Value": "0",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_spd_sel_mode",
+              "Value": "0",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
+              "ConditionIsCustom": true
+            }
+          ],
+          "Repeat": 0
+        }
+      ]
     },
     {
       "ButtonNumber": 6,
@@ -39,7 +143,7 @@
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
+          "Name": "FGS_PULL",
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
@@ -56,6 +160,32 @@
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "HDG",
               "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_alt_mode_sel",
+              "Value": "-1",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_spd_sel_mode",
+              "Value": "-1",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
+              "ConditionIsCustom": true
             }
           ],
           "Repeat": 0
@@ -66,7 +196,7 @@
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
+          "Name": "FGS_PULL_RELEASE",
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
@@ -82,6 +212,32 @@
               },
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "HDG",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_alt_mode_sel",
+              "Value": "0",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "Rotate/aircraft/controls/fgs_spd_sel_mode",
+              "Value": "0",
+              "VariableIsCustom": true,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
               "ConditionIsCustom": true
             }
           ],
