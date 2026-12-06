@@ -1271,7 +1271,7 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_caution",
+          "Condition": "Rotate/aircraft/systems/alert_m_caution_lt",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
