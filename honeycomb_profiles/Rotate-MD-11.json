@@ -1337,12 +1337,22 @@
     {
       "ByteIndex": 3,
       "BitIndex": 7,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit/warnings/annunciators/hydraulic_pressure",
+          "Condition": "Rotate/aircraft/systems/hyd_press_1_lt:0",
           "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/hyd_press_1_lt:1",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/hyd_press_1_lt:2",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": true
         }
       ]
     },
