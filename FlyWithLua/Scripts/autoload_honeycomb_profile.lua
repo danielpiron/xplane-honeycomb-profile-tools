@@ -9,12 +9,10 @@ local aircraft_profile = profile_dir .. stem .. ".json"
 local default_profile  = profile_dir .. default_profile_name .. ".json"
 
 local status_notice = nil
-local notice_color  = "yellow"
 local notice_until  = nil
 
-local function set_notice(msg, color, duration_sec)
+local function set_notice(msg, duration_sec)
   status_notice = msg
-  notice_color  = color or "yellow"
   notice_until  = duration_sec and (os.time() + duration_sec) or nil
 end
 
@@ -62,9 +60,9 @@ function HoneycombProfileHelper.activate_aircraft_profile()
     fallback_used  = true
     logMsg(string.format("%s%s.json not found; using %s", log_prefix, stem, active_name))
   else
-    local msg = string.format("%sNo %s.json or %s.json found; nothing set up", log_prefix, stem, default_profile_name)
-    logMsg(msg)
-    set_notice(msg, "yellow", nil)
+    local msg = string.format("No %s.json or %s.json found; nothing set up", stem, default_profile_name)
+    logMsg(log_prefix .. msg)
+    set_notice(msg, nil)
     return
   end
 
@@ -72,14 +70,14 @@ function HoneycombProfileHelper.activate_aircraft_profile()
   if ok then
     logMsg(log_prefix .. "Copied active profile to: " .. target_profile)
     if fallback_used then
-      set_notice(string.format("%s%s.json not found; activated %s", log_prefix, stem, active_name), "yellow", 12)
+      set_notice(string.format("%s.json not found; activated %s", stem, active_name), 12)
     else
-      set_notice(string.format("%sActivated %s", log_prefix, active_name), "green", 6)
+      set_notice(string.format("Activated %s", active_name), 6)
     end
   else
-    local msg = log_prefix .. "Copy failed: " .. err
-    logMsg(msg)
-    set_notice(msg, "red", nil)
+    local msg = "Copy failed: " .. err
+    logMsg(log_prefix .. msg)
+    set_notice(msg, nil)
   end
 end
 
@@ -93,9 +91,7 @@ function HoneycombProfileHelper.draw_notice()
     return
   end
 
-  graphics.set_color(0.08, 0.08, 0.08, 0.78)
-  graphics.draw_rectangle(30, SCREEN_HEIGHT - 75, SCREEN_WIDTH - 30, SCREEN_HEIGHT - 35)
-  draw_string(45, SCREEN_HEIGHT - 60, status_notice, notice_color)
+  bubble(30, SCREEN_HEIGHT - 120, "Honeycomb Profile Helper", status_notice)
 end
 
 do_every_draw("HoneycombProfileHelper.draw_notice()")
