@@ -938,7 +938,7 @@
         }
       ]
     },
-    {
+{
       "ByteIndex": 1,
       "BitIndex": 0,
       "ConditionLogic": "",
@@ -998,15 +998,15 @@
         }
       ]
     },
-    {
+{
       "ByteIndex": 1,
       "BitIndex": 5,
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/vvi_status",
-          "ConditionValue": ">=1",
-          "ConditionIsCustom": false
+          "Condition": "Rotate/aircraft/systems/instr_fma_alt_mode_ctnt:0",
+          "ConditionValue": "=13",
+          "ConditionIsCustom": true
         }
       ]
     },
