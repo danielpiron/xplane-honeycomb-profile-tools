@@ -1400,12 +1400,47 @@
     {
       "ByteIndex": 4,
       "BitIndex": 3,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/cabin_door_open",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "Condition": "Rotate/aircraft/systems/aft_l_cargo_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/aft_l_pass_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/aft_r_pass_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/ctr_r_cargo_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/fwd_l_ckt_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/fwd_r_cargo_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/fwd_r_ckt_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/systems/main_cargo_door_ratio",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         }
       ]
     }
