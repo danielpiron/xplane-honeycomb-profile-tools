@@ -1227,12 +1227,47 @@
     {
       "ByteIndex": 3,
       "BitIndex": 2,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/pitot_heat",
-          "ConditionValue": "=0",
-          "ConditionIsCustom": false
+          "Condition": "Rotate/aircraft/controls/anti_ice_eng_1",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_eng_2",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_eng_3",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_wing",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_tail",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_wshld_l",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_wshld_r",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "Rotate/aircraft/controls/anti_ice_wshld_hi",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         }
       ]
     },
