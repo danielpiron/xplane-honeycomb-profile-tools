@@ -926,40 +926,43 @@
     },
     {
       "ByteIndex": 3,
-      "BitIndex": 1,
+      "BitIndex": 2,
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:0",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "Condition": "laminar/CitX/ice/engine_left",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         },
         {
-          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:1",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "Condition": "laminar/CitX/ice/engine_right",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         },
         {
-          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:2",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
+          "Condition": "laminar/CitX/ice/stabilizer_left",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         },
         {
-          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:3",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 3,
-      "BitIndex": 2,
-      "ConditionLogic": "",
-      "Conditions": [
+          "Condition": "laminar/CitX/ice/stabilizer_right",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
         {
-          "Condition": "sim/cockpit2/annunciators/pitot_heat",
-          "ConditionValue": "=0",
-          "ConditionIsCustom": false
+          "Condition": "laminar/CitX/ice/slat",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "laminar/CitX/ice/wing_crossover",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
+        },
+        {
+          "Condition": "laminar/CitX/ice/windshield_air",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": true
         }
       ]
     },
