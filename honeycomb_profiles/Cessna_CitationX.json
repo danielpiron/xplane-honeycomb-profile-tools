@@ -879,8 +879,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_warning",
-          "ConditionValue": "=1",
+          "Condition": "laminar/CitX/annunciators/master_warning",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
@@ -1026,8 +1026,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_caution",
-          "ConditionValue": "=1",
+          "Condition": "laminar/CitX/annunciators/master_caution",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
