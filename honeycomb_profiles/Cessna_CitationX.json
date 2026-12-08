@@ -1014,8 +1014,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit/engine/APU_running",
-          "ConditionValue": "=1",
+          "Condition": "sim/cockpit2/electrical/APU_N1_percent",
+          "ConditionValue": ">99.0",
           "ConditionIsCustom": false
         }
       ]
