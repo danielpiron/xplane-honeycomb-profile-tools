@@ -994,22 +994,12 @@
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:0",
+          "Condition": "sim/flightmodel2/engines/starter_is_running:0",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:1",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:2",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:3",
+          "Condition": "sim/flightmodel2/engines/starter_is_running:1",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
