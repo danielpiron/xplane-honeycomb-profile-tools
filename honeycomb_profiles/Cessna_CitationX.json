@@ -926,14 +926,21 @@
           "Condition": "sim/cockpit2/annunciators/oil_pressure_low:1",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
-        },
+        }
+      ]
+    },
+    {
+      "ByteIndex": 3,
+      "BitIndex": 1,
+      "ConditionLogic": "OR",
+      "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/oil_pressure_low:2",
+          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:0",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/annunciators/oil_pressure_low:3",
+          "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:1",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
