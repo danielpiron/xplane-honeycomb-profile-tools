@@ -1100,8 +1100,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/cabin_door_open",
-          "ConditionValue": "=1",
+          "Condition": "sim/flightmodel2/misc/door_open_ratio:0",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
