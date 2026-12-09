@@ -1392,7 +1392,7 @@
       "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "laminar/B738/autopilot/heading_mode",
+          "Condition": "laminar/B738/autopilot/hdg_sel_status",
           "ConditionValue": ">=1"
         }
       ]
@@ -1458,7 +1458,7 @@
       "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "laminar/B738/autopilot/speed_status1",
+          "Condition": "laminar/B738/autopilot/lvl_chg_status",
           "ConditionValue": ">=1"
         }
       ]
