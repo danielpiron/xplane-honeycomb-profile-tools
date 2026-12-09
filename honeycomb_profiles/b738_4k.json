@@ -1411,10 +1411,18 @@
     {
       "ByteIndex": 1,
       "BitIndex": 3,
-      "ConditionLogic": "AND",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "laminar/B738/autopilot/vnav_status1",
+          "Condition": "laminar/B738/autopilot/lnav_status",
+          "ConditionValue": ">=1"
+        },
+        {
+          "Condition": "laminar/B738/engines/thrust_reverser_deploy_ratio:0",
+          "ConditionValue": ">=1"
+        },
+        {
+          "Condition": "laminar/B738/engines/thrust_reverser_deploy_ratio:1",
           "ConditionValue": ">=1"
         }
       ]
