@@ -1,0 +1,2375 @@
+{
+  "Version": 1,
+  "Language": "EN",
+  "SaveName": "b738_4k",
+  "Data": [
+    {
+      "ButtonNumber": 0,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/heading",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "",
+              "Value": "",
+              "Condition": "",
+              "ConditionValue": ""
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 1,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/hdg_nav",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 2,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/approach",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 3,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/back_course",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 4,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/altitude_hold",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 5,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/vertical_speed",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 6,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/autothrottle_toggle",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 7,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/servos_toggle",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 8,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 9,
+      "PressEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "sim/engines/thrust_reverse_toggle_1",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+              "ConditionValue": "0",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": 0
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "sim/engines/thrust_reverse_toggle_1",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+              "ConditionValue": "1",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": 0
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 10,
+      "PressEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "sim/engines/thrust_reverse_toggle_2",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+              "ConditionValue": "0",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": 0
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Name": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "ConditionLogic": "",
+          "Conditions": [
+            {
+              "Variable": "sim/engines/thrust_reverse_toggle_2",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+              "ConditionValue": "1",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": 0
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 11,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 12,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/airspeed_up",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "laminar/B738/autopilot/course_pilot_up",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "CRS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "laminar/B738/autopilot/heading_up",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "HDG"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/vertical_speed_up",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "VS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/altitude_up",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT"
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 13,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/airspeed_down",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "laminar/B738/autopilot/course_pilot_dn",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "CRS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "laminar/B738/autopilot/heading_dn",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "HDG"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/vertical_speed_down",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "VS"
+            },
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/autopilot/altitude_down",
+              "Value": "",
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "ALT"
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 14,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 15,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 16,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "INT:FCU_SELECTOR, string",
+              "Value": "IAS"
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "",
+              "Value": "",
+              "Condition": "",
+              "ConditionValue": ""
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 17,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "INT:FCU_SELECTOR, string",
+              "Value": "CRS"
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 18,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "INT:FCU_SELECTOR, string",
+              "Value": "HDG"
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 19,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "INT:FCU_SELECTOR, string",
+              "Value": "VS"
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 20,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "INT:FCU_SELECTOR, string",
+              "Value": "ALT"
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 21,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/flight_controls/pitch_trim_down",
+              "Value": "",
+              "Condition": "sim/cockpit/autopilot/autopilot_mode",
+              "ConditionValue": "0"
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 22,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/flight_controls/pitch_trim_up",
+              "Value": "",
+              "Condition": "sim/cockpit/autopilot/autopilot_mode",
+              "ConditionValue": "0"
+            }
+          ],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 23,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 24,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 25,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 26,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 27,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 28,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 29,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 30,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/flight_controls/landing_gear_up",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 31,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [
+            {
+              "DE": "",
+              "EN": "",
+              "FR": "",
+              "ES": "",
+              "Variable": "sim/flight_controls/landing_gear_down",
+              "Value": ""
+            }
+          ],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 32,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 33,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 34,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 35,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 36,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 37,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 38,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 39,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 40,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 41,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 42,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 43,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 44,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 45,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 46,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    },
+    {
+      "ButtonNumber": 47,
+      "PressEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "DE": "",
+          "EN": "",
+          "FR": "",
+          "ES": "",
+          "Variables": [],
+          "Variable": "",
+          "Value": "",
+          "Condition": "",
+          "ConditionValue": "",
+          "Conditions": [],
+          "Repeat": false
+        }
+      ]
+    }
+  ],
+  "LEDs": [
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 0,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/heading_mode",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 5,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/vs_status",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 3,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/vnav_status1",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 1,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/lnav_status",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 2,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/app_status",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 4,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/alt_hld_status",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 6,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/speed_status1",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 1,
+      "BitIndex": 7,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/autopilot/cmd_a_status",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 0,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/left_gear_safe",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 1,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/left_gear_transit",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 4,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/right_gear_safe",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 2,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/nose_gear_safe",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 5,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/right_gear_transit",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 3,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/nose_gear_transit",
+          "ConditionValue": ">=1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 5,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/master_caution_light",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 4,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/electrical/apu_door",
+          "ConditionValue": "1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 3,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/engine/starter1_pos",
+          "ConditionValue": "0"
+        },
+        {
+          "Condition": "laminar/B738/engine/starter2_pos",
+          "ConditionValue": "0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 6,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/six_pack_fire",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 2,
+      "BitIndex": 7,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/engine1_fire",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/engine2_fire",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 4,
+      "BitIndex": 1,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/parking_brake",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 1,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_c1",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_c2",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_l1",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_l2",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_r1",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/low_fuel_press_r2",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 2,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/wing_ice_on_L",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/wing_ice_on_R",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/cowl_ice_on_0",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/cowl_ice_on_1",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 4,
+      "BitIndex": 2,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "sim/cockpit/warnings/annunciators/low_voltage",
+          "ConditionValue": "1"
+        },
+        {
+          "Condition": "sim/cockpit2/annunciators/low_voltage",
+          "ConditionValue": "1"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 0,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "sim/cockpit/warnings/annunciators/oil_pressure_low",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "sim/cockpit2/annunciators/oil_pressure_low",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 3,
+      "BitIndex": 7,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/hyd_el_press_a",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/hyd_el_press_b",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/hyd_press_a",
+          "ConditionValue": ">0"
+        },
+        {
+          "Condition": "laminar/B738/annunciator/hyd_press_b",
+          "ConditionValue": ">0"
+        }
+      ]
+    },
+    {
+      "DE": "",
+      "EN": "",
+      "FR": "",
+      "ES": "",
+      "ByteIndex": 4,
+      "BitIndex": 3,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "laminar/B738/annunciator/six_pack_doors",
+          "ConditionValue": ">0"
+        }
+      ]
+    }
+  ],
+  "ConfiguratorSettings": {
+    "device": "Bravo Throttle Quadrant"
+  }
+}
