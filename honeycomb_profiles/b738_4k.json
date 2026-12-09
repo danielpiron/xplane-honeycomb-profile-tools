@@ -743,7 +743,7 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "Variable": "sim/flight_controls/pitch_trim_down",
+              "Variable": "laminar/B738/flight_controls/pitch_trim_down",
               "Value": "",
               "Condition": "sim/cockpit/autopilot/autopilot_mode",
               "ConditionValue": "0"
@@ -775,7 +775,7 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "Variable": "sim/flight_controls/pitch_trim_up",
+              "Variable": "laminar/B738/flight_controls/pitch_trim_up",
               "Value": "",
               "Condition": "sim/cockpit/autopilot/autopilot_mode",
               "ConditionValue": "0"
