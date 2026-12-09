@@ -1,22 +1,13 @@
 {
   "Version": 1,
-  "Language": "EN",
   "SaveName": "b738_4k",
   "Data": [
     {
       "ButtonNumber": 0,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/heading",
               "Value": ""
             }
@@ -27,10 +18,6 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "",
               "Value": "",
               "Condition": "",
@@ -42,10 +29,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -60,16 +43,8 @@
       "ButtonNumber": 1,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/hdg_nav",
               "Value": ""
             }
@@ -84,10 +59,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -102,16 +73,8 @@
       "ButtonNumber": 2,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/approach",
               "Value": ""
             }
@@ -126,10 +89,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -144,16 +103,8 @@
       "ButtonNumber": 3,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/back_course",
               "Value": ""
             }
@@ -168,10 +119,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -186,16 +133,8 @@
       "ButtonNumber": 4,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/altitude_hold",
               "Value": ""
             }
@@ -210,10 +149,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -228,16 +163,8 @@
       "ButtonNumber": 5,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/vertical_speed",
               "Value": ""
             }
@@ -252,10 +179,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -270,16 +193,8 @@
       "ButtonNumber": 6,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/autothrottle_toggle",
               "Value": ""
             }
@@ -294,10 +209,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -312,16 +223,8 @@
       "ButtonNumber": 7,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/servos_toggle",
               "Value": ""
             }
@@ -336,10 +239,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -354,10 +253,6 @@
       "ButtonNumber": 8,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -369,10 +264,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -501,10 +392,6 @@
       "ButtonNumber": 11,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -516,10 +403,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -534,10 +417,6 @@
       "ButtonNumber": 12,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -545,50 +424,30 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/airspeed_up",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "IAS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "laminar/B738/autopilot/course_pilot_up",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "CRS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "laminar/B738/autopilot/heading_up",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "HDG"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/vertical_speed_up",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "VS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/altitude_up",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
@@ -600,10 +459,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -618,10 +473,6 @@
       "ButtonNumber": 13,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -629,50 +480,30 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/airspeed_down",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "IAS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "laminar/B738/autopilot/course_pilot_dn",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "CRS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "laminar/B738/autopilot/heading_dn",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "HDG"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/vertical_speed_down",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "VS"
             },
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/autopilot/altitude_down",
               "Value": "",
               "Condition": "INT:FCU_SELECTOR, string",
@@ -684,10 +515,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -702,10 +529,6 @@
       "ButtonNumber": 14,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -717,10 +540,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -735,10 +554,6 @@
       "ButtonNumber": 15,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -750,10 +565,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -768,16 +579,8 @@
       "ButtonNumber": 16,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "INT:FCU_SELECTOR, string",
               "Value": "IAS"
             }
@@ -788,10 +591,6 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "",
               "Value": "",
               "Condition": "",
@@ -803,10 +602,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -821,16 +616,8 @@
       "ButtonNumber": 17,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "INT:FCU_SELECTOR, string",
               "Value": "CRS"
             }
@@ -845,10 +632,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -863,16 +646,8 @@
       "ButtonNumber": 18,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "INT:FCU_SELECTOR, string",
               "Value": "HDG"
             }
@@ -887,10 +662,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -905,16 +676,8 @@
       "ButtonNumber": 19,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "INT:FCU_SELECTOR, string",
               "Value": "VS"
             }
@@ -929,10 +692,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -947,16 +706,8 @@
       "ButtonNumber": 20,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "INT:FCU_SELECTOR, string",
               "Value": "ALT"
             }
@@ -971,10 +722,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -989,10 +736,6 @@
       "ButtonNumber": 21,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1000,10 +743,6 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/flight_controls/pitch_trim_down",
               "Value": "",
               "Condition": "sim/cockpit/autopilot/autopilot_mode",
@@ -1015,10 +754,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1033,10 +768,6 @@
       "ButtonNumber": 22,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1044,10 +775,6 @@
           "ConditionValue": "",
           "Conditions": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/flight_controls/pitch_trim_up",
               "Value": "",
               "Condition": "sim/cockpit/autopilot/autopilot_mode",
@@ -1059,10 +786,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1077,10 +800,6 @@
       "ButtonNumber": 23,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1092,10 +811,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1110,10 +825,6 @@
       "ButtonNumber": 24,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1125,10 +836,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1143,10 +850,6 @@
       "ButtonNumber": 25,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1158,10 +861,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1176,10 +875,6 @@
       "ButtonNumber": 26,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1191,10 +886,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1209,10 +900,6 @@
       "ButtonNumber": 27,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1224,10 +911,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1242,10 +925,6 @@
       "ButtonNumber": 28,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1257,10 +936,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1275,10 +950,6 @@
       "ButtonNumber": 29,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1290,10 +961,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1308,16 +975,8 @@
       "ButtonNumber": 30,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/flight_controls/landing_gear_up",
               "Value": ""
             }
@@ -1332,10 +991,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1350,16 +1005,8 @@
       "ButtonNumber": 31,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [
             {
-              "DE": "",
-              "EN": "",
-              "FR": "",
-              "ES": "",
               "Variable": "sim/flight_controls/landing_gear_down",
               "Value": ""
             }
@@ -1374,10 +1021,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1392,10 +1035,6 @@
       "ButtonNumber": 32,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1407,10 +1046,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1425,10 +1060,6 @@
       "ButtonNumber": 33,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1440,10 +1071,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1458,10 +1085,6 @@
       "ButtonNumber": 34,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1473,10 +1096,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1491,10 +1110,6 @@
       "ButtonNumber": 35,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1506,10 +1121,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1524,10 +1135,6 @@
       "ButtonNumber": 36,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1539,10 +1146,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1557,10 +1160,6 @@
       "ButtonNumber": 37,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1572,10 +1171,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1590,10 +1185,6 @@
       "ButtonNumber": 38,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1605,10 +1196,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1623,10 +1210,6 @@
       "ButtonNumber": 39,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1638,10 +1221,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1656,10 +1235,6 @@
       "ButtonNumber": 40,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1671,10 +1246,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1689,10 +1260,6 @@
       "ButtonNumber": 41,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1704,10 +1271,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1722,10 +1285,6 @@
       "ButtonNumber": 42,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1737,10 +1296,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1755,10 +1310,6 @@
       "ButtonNumber": 43,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1770,10 +1321,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1788,10 +1335,6 @@
       "ButtonNumber": 44,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1803,10 +1346,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1821,10 +1360,6 @@
       "ButtonNumber": 45,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1836,10 +1371,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1854,10 +1385,6 @@
       "ButtonNumber": 46,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1869,10 +1396,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1887,10 +1410,6 @@
       "ButtonNumber": 47,
       "PressEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1902,10 +1421,6 @@
       ],
       "ReleaseEvent": [
         {
-          "DE": "",
-          "EN": "",
-          "FR": "",
-          "ES": "",
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -1919,10 +1434,6 @@
   ],
   "LEDs": [
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 0,
       "ConditionLogic": "AND",
@@ -1934,10 +1445,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 5,
       "ConditionLogic": "AND",
@@ -1949,10 +1456,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 3,
       "ConditionLogic": "AND",
@@ -1964,10 +1467,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 1,
       "ConditionLogic": "AND",
@@ -1979,10 +1478,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 2,
       "ConditionLogic": "AND",
@@ -1994,10 +1489,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 4,
       "ConditionLogic": "AND",
@@ -2009,10 +1500,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 6,
       "ConditionLogic": "AND",
@@ -2024,10 +1511,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 1,
       "BitIndex": 7,
       "ConditionLogic": "AND",
@@ -2039,10 +1522,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 0,
       "ConditionLogic": "AND",
@@ -2054,10 +1533,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 1,
       "ConditionLogic": "AND",
@@ -2069,10 +1544,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 4,
       "ConditionLogic": "AND",
@@ -2084,10 +1555,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 2,
       "ConditionLogic": "AND",
@@ -2099,10 +1566,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 5,
       "ConditionLogic": "AND",
@@ -2114,10 +1577,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 3,
       "ConditionLogic": "AND",
@@ -2129,10 +1588,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 5,
       "ConditionLogic": "AND",
@@ -2144,10 +1599,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 4,
       "ConditionLogic": "AND",
@@ -2159,10 +1610,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 3,
       "ConditionLogic": "OR",
@@ -2178,10 +1625,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 6,
       "ConditionLogic": "AND",
@@ -2193,10 +1636,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 2,
       "BitIndex": 7,
       "ConditionLogic": "OR",
@@ -2212,10 +1651,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 4,
       "BitIndex": 1,
       "ConditionLogic": "AND",
@@ -2227,10 +1662,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 1,
       "ConditionLogic": "OR",
@@ -2262,10 +1693,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 2,
       "ConditionLogic": "OR",
@@ -2289,10 +1716,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 4,
       "BitIndex": 2,
       "ConditionLogic": "OR",
@@ -2308,10 +1731,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 0,
       "ConditionLogic": "OR",
@@ -2327,10 +1746,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 3,
       "BitIndex": 7,
       "ConditionLogic": "OR",
@@ -2354,10 +1769,6 @@
       ]
     },
     {
-      "DE": "",
-      "EN": "",
-      "FR": "",
-      "ES": "",
       "ByteIndex": 4,
       "BitIndex": 3,
       "ConditionLogic": "AND",
