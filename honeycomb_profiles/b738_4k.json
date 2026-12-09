@@ -6,24 +6,12 @@
       "ButtonNumber": 0,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/heading",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
           "ConditionValue": "",
-          "Conditions": [
-            {
-              "Variable": "",
-              "Value": "",
-              "Condition": "",
-              "ConditionValue": ""
-            }
-          ],
+          "Conditions": [],
           "Repeat": false
         }
       ],
@@ -43,12 +31,7 @@
       "ButtonNumber": 1,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/hdg_nav",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -73,12 +56,7 @@
       "ButtonNumber": 2,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/approach",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -103,12 +81,7 @@
       "ButtonNumber": 3,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/back_course",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -133,12 +106,7 @@
       "ButtonNumber": 4,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/altitude_hold",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -163,12 +131,7 @@
       "ButtonNumber": 5,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/vertical_speed",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -193,12 +156,7 @@
       "ButtonNumber": 6,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/autothrottle_toggle",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -223,12 +181,7 @@
       "ButtonNumber": 7,
       "PressEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "sim/autopilot/servos_toggle",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
