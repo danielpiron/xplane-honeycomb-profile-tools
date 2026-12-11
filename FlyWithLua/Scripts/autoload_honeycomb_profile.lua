@@ -1,12 +1,19 @@
 local log_prefix = "[Honeycomb Profile Helper] "
 local default_profile_name = "Default_Throttle"
 
-local stem = (AIRCRAFT_FILENAME or ""):match("^(.+)%.[Aa][Cc][Ff]$") or (AIRCRAFT_FILENAME or "")
 local profile_dir = SYSTEM_DIRECTORY .. "Resources/plugins/AFC_Bridge/honeycomb_profiles/"
 local target_profile = SYSTEM_DIRECTORY .. "Resources/plugins/AFC_Bridge/win_x64/BFC_Throttle_Config.json"
 
-local aircraft_profile = profile_dir .. stem .. ".json"
-local default_profile  = profile_dir .. default_profile_name .. ".json"
+-- Maps lowercase .acf stem -> target profile stem (without .json)
+local acf_stem_aliases = {
+  ["b738"]     = "B737_NG",
+  ["b738_4k"]  = "B737_NG",
+  ["737_9eng"] = "B737_NG",
+  ["737_60ng"] = "B737_NG",
+  ["737_70ng"] = "B737_NG",
+  ["737_80ng"] = "B737_NG",
+  ["737_90ng"] = "B737_NG",
+}
 
 local status_notice = nil
 local notice_until  = nil
@@ -43,37 +50,60 @@ local function copy_file(src, dst)
   return true
 end
 
+local function resolve_profile_candidates(acf_stem)
+  local candidates = {}
+
+  if acf_stem ~= "" then
+    table.insert(candidates, {
+      path  = profile_dir .. acf_stem .. ".json",
+      label = acf_stem .. ".json",
+      tier  = "acf",
+    })
+
+    local alias_key = acf_stem_aliases[acf_stem:lower()]
+    if alias_key and alias_key ~= "" then
+      table.insert(candidates, {
+        path  = profile_dir .. alias_key .. ".json",
+        label = alias_key .. ".json",
+        tier  = "alias",
+      })
+    end
+  end
+
+  table.insert(candidates, {
+    path  = profile_dir .. default_profile_name .. ".json",
+    label = default_profile_name .. ".json",
+    tier  = "default",
+  })
+
+  return candidates
+end
+
 HoneycombProfileHelper = {}
 
 function HoneycombProfileHelper.activate_aircraft_profile()
-  local active_profile = nil
-  local active_name    = nil
-  local fallback_used  = false
+  local acf_stem = (AIRCRAFT_FILENAME or ""):match("^(.+)%.[Aa][Cc][Ff]$") or (AIRCRAFT_FILENAME or "")
+  local candidates = resolve_profile_candidates(acf_stem)
+  local chosen = nil
 
-  if file_exists(aircraft_profile) then
-    active_profile = aircraft_profile
-    active_name    = stem .. ".json"
-    logMsg(log_prefix .. "Selected profile: " .. active_profile)
-  elseif file_exists(default_profile) then
-    active_profile = default_profile
-    active_name    = default_profile_name .. ".json"
-    fallback_used  = true
-    logMsg(string.format("%s%s.json not found; using %s", log_prefix, stem, active_name))
-  else
-    local msg = string.format("No %s.json or %s.json found; nothing set up", stem, default_profile_name)
+  for _, c in ipairs(candidates) do
+    if file_exists(c.path) then
+      chosen = c
+      break
+    end
+  end
+
+  if not chosen then
+    local msg = string.format("No matching profile found for %s; nothing set up", acf_stem)
     logMsg(log_prefix .. msg)
     set_notice(msg, nil)
     return
   end
 
-  local ok, err = copy_file(active_profile, target_profile)
+  local ok, err = copy_file(chosen.path, target_profile)
   if ok then
-    logMsg(log_prefix .. "Copied active profile to: " .. target_profile)
-    if fallback_used then
-      set_notice(string.format("%s.json not found; activated %s", stem, active_name), 12)
-    else
-      set_notice(string.format("Activated %s", active_name), 6)
-    end
+    logMsg(log_prefix .. string.format("Activated [%s] %s -> %s", chosen.tier, chosen.label, target_profile))
+    set_notice(string.format("Activated %s (%s)", chosen.label, chosen.tier), chosen.tier == "acf" and 6 or 10)
   else
     local msg = "Copy failed: " .. err
     logMsg(log_prefix .. msg)
