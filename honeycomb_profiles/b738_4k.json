@@ -1414,7 +1414,7 @@
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "laminar/B738/autopilot/lnav_status",
+          "Condition": "laminar/B738/autopilot/vnav_status1",
           "ConditionValue": ">=1"
         },
         {
