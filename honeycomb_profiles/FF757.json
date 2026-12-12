@@ -13,34 +13,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/hdgConfButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/hdgConfButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/hdgConfButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/hdgConfButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -69,34 +42,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/vnavButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/vnavButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/vnavButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/vnavButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -125,34 +71,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/lnavButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/lnavButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/lnavButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/lnavButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -181,34 +100,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/locButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/locButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/locButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/locButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -237,34 +129,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/appButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/appButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/appButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/appButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -293,34 +158,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/vviButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/vviButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/vviButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/vviButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -349,34 +187,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/spdButton",
-              "Value": "0",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/spdButton",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/spdButton",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/spdButton",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
@@ -405,34 +216,7 @@
           "Condition": "",
           "ConditionValue": "",
           "ConditionLogic": "",
-          "Conditions": [
-            {
-              "Variable": "1-sim/AP/cmd_L_Button",
-              "Value": "1",
-              "VariableIsCustom": false,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/cmd_L_Button",
-              "ConditionValue": "0",
-              "ConditionIsCustom": false
-            },
-            {
-              "Variable": "1-sim/AP/cmd_L_Button",
-              "Value": "0",
-              "VariableIsCustom": true,
-              "VariableBoundaries": {
-                "MinValue": "",
-                "MaxValue": "",
-                "Clamp": false
-              },
-              "Condition": "1-sim/AP/cmd_L_Button",
-              "ConditionValue": "1",
-              "ConditionIsCustom": false
-            }
-          ],
+          "Conditions": [],
           "Repeat": 0
         }
       ],
