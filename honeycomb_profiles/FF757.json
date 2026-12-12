@@ -1839,11 +1839,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 3,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "1-sim/AP/lamp/10",
-          "ConditionValue": ">0",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+          "ConditionValue": "1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+          "ConditionValue": "1",
           "ConditionIsCustom": false
         }
       ]
