@@ -1902,10 +1902,20 @@
     {
       "ByteIndex": 1,
       "BitIndex": 7,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "1-sim/AP/lamp/12",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/AP/lamp/13",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/AP/lamp/14",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
