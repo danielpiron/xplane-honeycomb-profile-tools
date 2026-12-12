@@ -1420,10 +1420,14 @@
     {
       "ByteIndex": 1,
       "BitIndex": 1,
-      "ConditionLogic": "AND",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "laminar/B738/autopilot/lnav_status",
+          "ConditionValue": ">=1"
+        },
+        {
+          "Condition": "laminar/B738/autopilot/vorloc_status",
           "ConditionValue": ">=1"
         }
       ]
