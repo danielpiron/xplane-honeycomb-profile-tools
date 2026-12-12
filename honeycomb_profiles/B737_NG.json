@@ -939,12 +939,7 @@
       ],
       "ReleaseEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "laminar/B738/push_button/gear_down",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
@@ -969,12 +964,7 @@
       ],
       "ReleaseEvent": [
         {
-          "Variables": [
-            {
-              "Variable": "laminar/B738/push_button/gear_up",
-              "Value": ""
-            }
-          ],
+          "Variables": [],
           "Variable": "",
           "Value": "",
           "Condition": "",
