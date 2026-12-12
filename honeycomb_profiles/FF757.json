@@ -806,19 +806,31 @@
         }
       ]
     },
-    {
+{
       "ButtonNumber": 21,
       "PressEvent": [
         {
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
           "Condition": "",
           "ConditionValue": "",
-          "ConditionLogic": "",
-          "Conditions": [],
-          "Repeat": 0
+          "Conditions": [
+            {
+              "Variable": "1-sim/comm/AP/vviDN",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "1-sim/AP/lamp/7",
+              "ConditionValue": ">0",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": false
         }
       ],
       "ReleaseEvent": [
@@ -826,12 +838,10 @@
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
           "Condition": "",
           "ConditionValue": "",
-          "ConditionLogic": "",
           "Conditions": [],
-          "Repeat": 0
+          "Repeat": false
         }
       ]
     },
@@ -842,12 +852,24 @@
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
           "Condition": "",
           "ConditionValue": "",
-          "ConditionLogic": "",
-          "Conditions": [],
-          "Repeat": 0
+          "Conditions": [
+            {
+              "Variable": "1-sim/comm/AP/vviUP",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "1-sim/AP/lamp/7",
+              "ConditionValue": ">0",
+              "ConditionIsCustom": false
+            }
+          ],
+          "Repeat": false
         }
       ],
       "ReleaseEvent": [
@@ -855,12 +877,10 @@
           "Variables": [],
           "Variable": "",
           "Value": "",
-          "Name": "",
           "Condition": "",
           "ConditionValue": "",
-          "ConditionLogic": "",
           "Conditions": [],
-          "Repeat": 0
+          "Repeat": false
         }
       ]
     },
