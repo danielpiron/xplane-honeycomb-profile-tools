@@ -6,13 +6,26 @@ local target_profile = SYSTEM_DIRECTORY .. "Resources/plugins/AFC_Bridge/win_x64
 
 -- Maps lowercase .acf stem -> target profile stem (without .json)
 local acf_stem_aliases = {
-  ["b738"]     = "B737_NG",
-  ["b738_4k"]  = "B737_NG",
-  ["737_9eng"] = "B737_NG",
-  ["737_60ng"] = "B737_NG",
-  ["737_70ng"] = "B737_NG",
-  ["737_80ng"] = "B737_NG",
-  ["737_90ng"] = "B737_NG",
+  -- Zibo
+  ["b738"]         = "B737_NG",
+  ["b738_4k"]      = "B737_NG",
+  ["737_9eng"]     = "B737_NG",
+
+  -- LevelUp
+  ["737_60ng"]     = "B737_NG",
+  ["737_70ng"]     = "B737_NG",
+  ["737_80ng"]     = "B737_NG",
+  ["737_90ng"]     = "B737_NG",
+
+  -- FlightFactor 757
+  ["757-200_xp11"] = "FF757",
+  ["757-200_xp12"] = "FF757",
+  ["757-300_xp11"] = "FF757",
+  ["757-300_xp12"] = "FF757",
+  ["757-c32_xp11"] = "FF757",
+  ["757-c32_xp12"] = "FF757",
+  ["757-rf_xp11"]  = "FF757",
+  ["757-rf_xp12"]  = "FF757",
 }
 
 local status_notice = nil
