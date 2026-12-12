@@ -1806,8 +1806,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/heading_mode",
-          "ConditionValue": "1",
+          "Condition": "1-sim/AP/lamp/6",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
@@ -1815,10 +1815,10 @@
     {
       "ByteIndex": 1,
       "BitIndex": 1,
-      "ConditionLogic": "AND",
+      "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "1-sim/AP/lamp/4",
+          "Condition": "1-sim/AP/lamp/3",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
@@ -1827,10 +1827,15 @@
     {
       "ByteIndex": 1,
       "BitIndex": 2,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "1-sim/AP/lamp/3",
+          "Condition": "1-sim/AP/lamp/10",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/AP/lamp/11",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
@@ -1850,6 +1855,11 @@
           "Condition": "sim/cockpit2/annunciators/reverser_on:1",
           "ConditionValue": "1",
           "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/AP/lamp/4",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -1859,7 +1869,7 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "1-sim/AP/lamp/11",
+          "Condition": "1-sim/AP/lamp/8",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
@@ -1883,7 +1893,7 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "1-sim/AP/lamp/2",
+          "Condition": "1-sim/AP/lamp/5",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
