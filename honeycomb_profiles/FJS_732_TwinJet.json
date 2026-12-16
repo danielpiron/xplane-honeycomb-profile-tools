@@ -593,8 +593,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
+          "ConditionValue": ">0.01",
           "ConditionIsCustom": false
         }
       ]
@@ -605,8 +605,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
+          "ConditionValue": ">0.01",
           "ConditionIsCustom": false
         }
       ]
@@ -617,13 +617,13 @@
       "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
+          "ConditionValue": ">0.01",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
+          "ConditionValue": ">0.01",
           "ConditionIsCustom": false
         }
       ]
