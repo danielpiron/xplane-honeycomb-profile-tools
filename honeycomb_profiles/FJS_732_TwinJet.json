@@ -533,8 +533,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/heading_mode",
-          "ConditionValue": "1",
+          "Condition": "FJS/732/Autopilot/AP_heading_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
@@ -545,8 +545,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/nav_status",
-          "ConditionValue": ">=1",
+          "Condition": "FJS/732/Autopilot/AP_nav_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
@@ -557,8 +557,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/approach_status",
-          "ConditionValue": ">=1",
+          "Condition": "FJS/732/Autopilot/AP_glideslope_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
@@ -566,11 +566,11 @@
     {
       "ByteIndex": 1,
       "BitIndex": 3,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/backcourse_status",
-          "ConditionValue": ">=1",
+          "Condition": "sim/cockpit2/annunciators/reverser_on",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -581,8 +581,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/altitude_hold_status",
-          "ConditionValue": ">=1",
+          "Condition": "FJS/732/Autopilot/AP_altitude_hold_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
@@ -593,8 +593,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/vvi_status",
-          "ConditionValue": ">=1",
+          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -605,8 +605,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/speed_status",
-          "ConditionValue": ">=1",
+          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -614,10 +614,15 @@
     {
       "ByteIndex": 1,
       "BitIndex": 7,
-      "ConditionLogic": "",
+      "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/servos_on",
+          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
