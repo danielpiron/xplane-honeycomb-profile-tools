@@ -88,7 +88,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/autopilot/nose_up",
+              "Variable": "sim/radios/copilot_obs_HSI_up",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
@@ -114,7 +114,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/GPS/g1000n1_crs_up",
+              "Variable": "sim/radios/obs_HSI_up",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
@@ -171,7 +171,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/autopilot/nose_down",
+              "Variable": "sim/radios/copilot_obs_HSI_down",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
@@ -197,7 +197,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/GPS/g1000n1_crs_down",
+              "Variable": "sim/radios/obs_HSI_down",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
