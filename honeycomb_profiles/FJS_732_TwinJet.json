@@ -867,11 +867,16 @@
     {
       "ByteIndex": 3,
       "BitIndex": 5,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_caution",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/Annun/MasterCautionLITL",
+          "ConditionValue": ">0.01",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Annun/MasterCautionLITR",
+          "ConditionValue": ">0.01",
           "ConditionIsCustom": false
         }
       ]
