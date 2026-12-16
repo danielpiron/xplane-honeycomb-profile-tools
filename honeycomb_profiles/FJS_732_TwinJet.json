@@ -806,37 +806,42 @@
     {
       "ByteIndex": 3,
       "BitIndex": 2,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/pitot_heat",
-          "ConditionValue": "=0",
+          "Condition": "FJS/732/AntiIce/EngAntiIce1Switch",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/AntiIce/EngAntiIce2Switch",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/AntiIce/WingAntiIceSwitch",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
     },
     {
       "ByteIndex": 3,
-      "BitIndex": 3,
+      "BitIndex": 2,
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:0",
+          "Condition": "sim/cockpit2/ice/ice_inlet_heat_on_per_engine:0",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:1",
+          "Condition": "sim/cockpit2/ice/ice_inlet_heat_on_per_engine:1",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:2",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:3",
+          "Condition": "FJS/732/AntiIce/WingAntiIceSwitch",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
