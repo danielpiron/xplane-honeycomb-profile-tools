@@ -530,11 +530,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 0,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "FJS/732/Autopilot/AP_heading_status",
-          "ConditionValue": "=2",
+          "ConditionValue": ">=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/FD_heading_status",
+          "ConditionValue": ">=1",
           "ConditionIsCustom": false
         }
       ]
@@ -542,11 +547,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 1,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "FJS/732/Autopilot/AP_nav_status",
-          "ConditionValue": "=2",
+          "ConditionValue": ">=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/FD_nav_status",
+          "ConditionValue": ">=1",
           "ConditionIsCustom": false
         }
       ]
@@ -554,11 +564,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 2,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "FJS/732/Autopilot/AP_glideslope_status",
-          "ConditionValue": "=2",
+          "ConditionValue": ">=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/FD_glideslope_status",
+          "ConditionValue": ">=1",
           "ConditionIsCustom": false
         }
       ]
@@ -578,11 +593,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 4,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "FJS/732/Autopilot/AP_altitude_hold_status",
-          "ConditionValue": "=2",
+          "ConditionValue": ">=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/FD_altitude_hold_status",
+          "ConditionValue": ">=1",
           "ConditionIsCustom": false
         }
       ]
