@@ -614,16 +614,26 @@
     {
       "ByteIndex": 1,
       "BitIndex": 7,
-      "ConditionLogic": "AND",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "FJS/732/Autopilot/APRollEngageSwitch",
-          "ConditionValue": ">0.01",
+          "Condition": "FJS/732/Autopilot/AP_heading_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "FJS/732/Autopilot/APPitchEngageSwitch",
-          "ConditionValue": ">0.01",
+          "Condition": "FJS/732/Autopilot/AP_nav_status",
+          "ConditionValue": "=2",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/AP_glideslope_status",
+          "ConditionValue": "=2",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/Autopilot/AP_altitude_hold_status",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
