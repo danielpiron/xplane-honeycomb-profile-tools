@@ -837,6 +837,23 @@
     },
     {
       "ByteIndex": 3,
+      "BitIndex": 3,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "sim/flightmodel2/engines/starter_is_running:0",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "sim/flightmodel2/engines/starter_is_running:1",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 3,
       "BitIndex": 4,
       "ConditionLogic": "",
       "Conditions": [
