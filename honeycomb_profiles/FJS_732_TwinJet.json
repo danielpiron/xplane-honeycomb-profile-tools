@@ -979,11 +979,31 @@
     {
       "ByteIndex": 4,
       "BitIndex": 3,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/cabin_door_open",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/DoorSta/Door1",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/Door2",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/Door3",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/CargoDoorFor",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/CargoDoorAft",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
