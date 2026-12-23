@@ -1005,6 +1005,16 @@
           "Condition": "FJS/732/DoorSta/CargoDoorAft",
           "ConditionValue": ">0",
           "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/ForStairFold",
+          "ConditionValue": "<1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "FJS/732/DoorSta/AftStairAngle",
+          "ConditionValue": "<137",
+          "ConditionIsCustom": false
         }
       ]
     }
