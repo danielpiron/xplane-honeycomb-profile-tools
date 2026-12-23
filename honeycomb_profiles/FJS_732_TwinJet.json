@@ -763,23 +763,18 @@
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/engine_fires:0",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/FireProtect/Eng1FireLight",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/annunciators/engine_fires:1",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/FireProtect/Eng2FireLight",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/annunciators/engine_fires:2",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/annunciators/engine_fires:3",
-          "ConditionValue": "=1",
+          "Condition": "FJS/732/FireProtect/APU_FireLight",
+          "ConditionValue": ">0",
           "ConditionIsCustom": false
         }
       ]
