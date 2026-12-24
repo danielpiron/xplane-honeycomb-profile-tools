@@ -250,7 +250,7 @@
       "PressEvent": [],
       "ReleaseEvent": []
     },
- {
+    {
       "ButtonNumber": 8,
       "PressEvent": [
         {
@@ -1002,8 +1002,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/altitude_hold_status",
-          "ConditionValue": ">=1",
+          "Condition": "Rotate/aircraft/systems/instr_fma_alt_mode_ctnt:0",
+          "ConditionValue": "=6",
           "ConditionIsCustom": false
         }
       ]
