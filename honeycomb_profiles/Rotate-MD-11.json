@@ -250,7 +250,7 @@
       "PressEvent": [],
       "ReleaseEvent": []
     },
-    {
+ {
       "ButtonNumber": 8,
       "PressEvent": [
         {
@@ -271,7 +271,7 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:0",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:0",
               "ConditionValue": "0",
               "ConditionIsCustom": false
             }
@@ -298,8 +298,8 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:0",
-              "ConditionValue": ">0",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+              "ConditionValue": "1",
               "ConditionIsCustom": false
             }
           ],
@@ -328,7 +328,7 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:1",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:1",
               "ConditionValue": "0",
               "ConditionIsCustom": false
             }
@@ -355,8 +355,8 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:1",
-              "ConditionValue": ">0",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+              "ConditionValue": "1",
               "ConditionIsCustom": false
             }
           ],
@@ -385,7 +385,7 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:2",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:2",
               "ConditionValue": "0",
               "ConditionIsCustom": false
             }
@@ -412,8 +412,8 @@
                 "MaxValue": "",
                 "Clamp": false
               },
-              "Condition": "sim/cockpit/warnings/annunciators/reverser_on:2",
-              "ConditionValue": ">0",
+              "Condition": "sim/cockpit2/annunciators/reverser_on:2",
+              "ConditionValue": "1",
               "ConditionIsCustom": false
             }
           ],
