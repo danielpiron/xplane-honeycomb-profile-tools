@@ -5,12 +5,12 @@ description: Edit and configure Honeycomb Bravo Throttle Quadrant JSON profile f
 
 # xplane12-honeycomb-bravo-json
 
-Edit Honeycomb Configurator JSON profiles for the Honeycomb Bravo Throttle Quadrant in X-Plane 12 cleanly, manually, and empirically, combining exact `AFC_Bridge` JSON mechanics with practical flight-deck workflow discipline and clean `.prf` / `.acf` coordination.
+Edit Honeycomb Bravo Throttle Quadrant (`AFC_Bridge`) JSON profiles for X-Plane 12 cleanly, manually, and empirically, following the `Default_Throttle.json` schema contract and practical flight-deck workflow discipline.
 
 ## Reference Files
 
-  * `references/afc_bridge_schema.md` — Authoritative root-to-leaf `AFC_Bridge` JSON schema (`Version`, `SaveName`, `Data`, `LEDs`, `ConfiguratorSettings`), indexing rules (`ButtonNumber` 0-indexed, `ByteIndex` 1-indexed, `BitIndex` 0-indexed), `Variables` vs. `Conditions` execution semantics, and normalization rules. **Read this before writing, editing, or auditing any profile JSON snippet.**
-  * `references/bravo_json_hardware_mapping.md` — Standard Honeycomb Bravo LED matrix (`ByteIndex` / `BitIndex`) and `ButtonID` (`1`–`48` vs. X-Plane `Btn 0`–`47`) reference. Use this table plus the target `.json` file to establish hardware coordinates; treat live simulator datarefs/commands as authoritative for aircraft behavior and values.
+  * `references/afc_bridge_schema.md` — Authoritative root-to-leaf `AFC_Bridge` JSON schema locked to `Default_Throttle.json` (`Version`, `SaveName`, `Data`, `LEDs`, `ConfiguratorSettings`), 0-indexed rules (`ButtonNumber`, `ByteIndex`, `BitIndex`), `Variables` vs. `Conditions` execution semantics, and normalization rules. **Read this before writing, editing, or auditing any profile JSON snippet.**
+  * `references/bravo_json_hardware_mapping.md` — Standard Honeycomb Bravo LED matrix (`ByteIndex` / `BitIndex`, 0-indexed) and `ButtonNumber` (0-indexed, `0`–`47`) reference. Use this table plus the target `.json` file to establish hardware coordinates; treat live simulator datarefs/commands as authoritative for aircraft behavior and values.
 
 ## When to Use
 
@@ -31,25 +31,25 @@ Edit Honeycomb Configurator JSON profiles for the Honeycomb Bravo Throttle Quadr
       * **Phase-of-flight reliability:** Make high-workload controls (autothrottle/AP modes, altitude/heading/speed selection, reversers/detents, gear/flaps) consistent and predictable so eyes stay outside or on primary flight instruments during departure, approach, and missed approach/go-around.
       * **Airframe fidelity without guessing:** Never assume one aircraft's dataref names, scaling, electrical/brightness gating, array indices, or enum values apply to another aircraft.
 4.  **Inspect hardware mapping, schema, and local artifacts before editing:**
-      * Read `references/afc_bridge_schema.md` and look up or confirm `ByteIndex` (1-indexed), `BitIndex` (0-indexed), and `ButtonNumber` (0-indexed) / `ButtonID` in `references/bravo_json_hardware_mapping.md` and the target `.json` file **before** writing any snippet or naming a slot.
-      * Treat the target/pasted `.json` file as ground truth for exact keys, types, and field presence; never guess a slot from memory or invent a placeholder index when unconfirmed.
+      * Read `references/afc_bridge_schema.md` and confirm `ByteIndex` (0-indexed), `BitIndex` (0-indexed), and `ButtonNumber` (0-indexed) in `references/bravo_json_hardware_mapping.md` and the target `.json` file **before** writing any snippet or naming a slot.
+      * Treat `Default_Throttle.json` and the target `.json` file as ground truth for exact keys, value types (`"Version": 1`, `"Repeat": 0|3`), nesting, and field presence; never guess a slot from memory or invent a placeholder index when unconfirmed.
       * Inspect existing target JSON entries, aircraft scripts (Lua, XLua, SASL), and relevant `.prf` sections first so you do not create duplicate `(ByteIndex, BitIndex)` or `ButtonNumber` entries.
 5.  **Verify empirically with typed `xp-query` snapshots (zero type guessing):**
       * Require typed JSONL records (`name`, `value_type`, `id`, `value`, `len`) from `xp-query.py` (X-Plane 12+ Web API v2+, optional `--copy` from VS Code). Never infer `int` vs. `float` from `0` vs. `0.0` or array length; if `value_type` is missing, treat the type as unknown/unverified.
       * Separate **representation** (`value_type` and `len`, including 0-based colon array bounds `:0`..`:len-1`) from **semantics** (verified via two-state captures across transitions such as off/cold, armed, active/captured, or fault/test).
       * Derive float tolerances or noise floors empirically from live baseline vs. target-state snapshots rather than assuming a hardcoded epsilon.
       * Fall back to aircraft scripts, dataref dumps, or `Log.txt` when live query tools are unavailable, and explicitly mark unverified types/values.
-6.  **Apply `AFC_Bridge` condition, execution, and schema rules strictly:**
+6.  **Apply `Default_Throttle.json` / `AFC_Bridge` schema and execution rules strictly:**
       * Set `"ConditionIsCustom": false` for **all** X-Plane datarefs (both `sim/` and aircraft/add-on datarefs).
-      * Set `"ConditionIsCustom": true` **only** for internal Configurator / `AFC_Bridge` variables (such as `INT:...`).
+      * Set `"ConditionIsCustom": true` (and `"VariableIsCustom": true` when writing) **only** for internal `AFC_Bridge` variables (such as `"INT:FCU_SELECTOR, string"`).
       * Respect `Variables` vs. `Conditions` semantics: top-level `PressEvent[i].Variables` / `ReleaseEvent[i].Variables` runs unconditionally on the event, while entries inside `Conditions` evaluate `Condition` / `ConditionValue` and may pair an action `Variable` / `Value` / `VariableBoundaries`. Leave verified-working `Conditions` action blocks intact unless changing behavior or fixing a bug.
-      * Set `"ConditionLogic"` (`"AND"`, `"OR"`, or `""`) accurately across `LEDs`, keep optional style normalizations separate from functional changes, and maintain valid JSON syntax with no duplicate keys or duplicate `(ByteIndex, BitIndex)` / `ButtonNumber` blocks.
-7.  **Keep changes localized and reloads fast:** Return small, reviewable JSON snippets for `git diff`, keep the default profile untouched, use `.acf`-matching profile names in a Git-tracked project, and reload via `AFC_Bridge.Reload` rather than Configurator UI round-trips.
+      * Use `"ConditionLogic": ""` for single-condition LED entries and `"AND"` / `"OR"` for multi-condition entries. Maintain valid JSON syntax with no duplicate keys or duplicate `(ByteIndex, BitIndex)` / `ButtonNumber` blocks.
+7.  **Keep changes localized and reloads fast:** Return small, reviewable JSON snippets for `git diff`, keep `Default_Throttle.json` untouched, use `.acf`-matching profile names in a Git-tracked project, and reload via `AFC_Bridge.Reload`.
 
 ## Gotchas
 
-  * Remember the index bases: `ButtonNumber` is 0-indexed, `ByteIndex` is 1-indexed, and `BitIndex` is 0-indexed.
+  * All JSON indices are **0-indexed**: `ButtonNumber` (`0`–`47`), `ByteIndex` (`0`–`4`), `BitIndex` (`0`–`7`), and dataref array slices (`:0`..`:len-1`).
+  * Match `Default_Throttle.json` field types exactly: `"Version"` is an integer (`1`), `"Repeat"` is an integer (`0` or `3`), and unused `PressEvent` / `ReleaseEvent` slots are empty arrays (`[]`).
   * For `float` / `float_array` datarefs, inequality operators (`>`, `>=`, `<`, `<=`) and strict equality checks can fail or misfire on subnormal noise or near-target values in `AFC_Bridge`—confirm exact behavior and noise floors from live `xp-query` snapshots rather than guessing a fixed epsilon.
   * Confirm whether a custom symbol is a writable/readable dataref or a command before placing it in `Conditions` or `PressEvent` / `ReleaseEvent`.
-  * Always bound colon array indices (`:0`, `:1`, `:2`) to the verified `len` and verify enum meanings empirically per aircraft rather than assuming numeric codes.
   * In X-Plane `.prf` files, all connected HID devices share flat index arrays (`_joy_BUTN_use*`, `_joy_AXIS_use*`) mapped by device ID—confirm which device owns a button index before diagnosing conflicts.
