@@ -629,10 +629,15 @@
     {
       "ByteIndex": 1,
       "BitIndex": 3,
-      "ConditionLogic": "OR",
+      "ConditionLogic": "AND",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/reverser_on",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "sim/cockpit2/annunciators/reverser_on:1",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
