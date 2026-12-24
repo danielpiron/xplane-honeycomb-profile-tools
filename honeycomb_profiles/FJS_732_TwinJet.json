@@ -49,13 +49,61 @@
     },
     {
       "ButtonNumber": 9,
-      "PressEvent": [],
-      "ReleaseEvent": []
+      "PressEvent": [
+        {
+          "Variables": [],
+          "Variable": "sim/engines/thrust_reverse_toggle_1",
+          "Value": "",
+          "Name": "ENG1_REV_ON_IF_STOWED",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+          "ConditionValue": "0",
+          "ConditionLogic": "",
+          "Conditions": [],
+          "Repeat": 0
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "Variables": [],
+          "Variable": "sim/engines/thrust_reverse_toggle_1",
+          "Value": "",
+          "Name": "ENG1_REV_OFF_IF_DEPLOYED",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:0",
+          "ConditionValue": "1",
+          "ConditionLogic": "",
+          "Conditions": [],
+          "Repeat": 0
+        }
+      ]
     },
     {
       "ButtonNumber": 10,
-      "PressEvent": [],
-      "ReleaseEvent": []
+      "PressEvent": [
+        {
+          "Variables": [],
+          "Variable": "sim/engines/thrust_reverse_toggle_2",
+          "Value": "",
+          "Name": "ENG2_REV_ON_IF_STOWED",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+          "ConditionValue": "0",
+          "ConditionLogic": "",
+          "Conditions": [],
+          "Repeat": 0
+        }
+      ],
+      "ReleaseEvent": [
+        {
+          "Variables": [],
+          "Variable": "sim/engines/thrust_reverse_toggle_2",
+          "Value": "",
+          "Name": "ENG2_REV_OFF_IF_DEPLOYED",
+          "Condition": "sim/cockpit2/annunciators/reverser_on:1",
+          "ConditionValue": "1",
+          "ConditionLogic": "",
+          "Conditions": [],
+          "Repeat": 0
+        }
+      ]
     },
     {
       "ButtonNumber": 11,
