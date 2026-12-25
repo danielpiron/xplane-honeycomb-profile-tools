@@ -26,6 +26,19 @@
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "ALT",
               "ConditionIsCustom": true
+            },
+            {
+              "Variable": "AirbusFBW/PushVSSel",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "VS",
+              "ConditionIsCustom": true
             }
           ],
           "Repeat": 0
@@ -81,6 +94,19 @@
               },
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "ALT",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "AirbusFBW/PullVSSel",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "VS",
               "ConditionIsCustom": true
             }
           ],
@@ -244,7 +270,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/autopilot/nose_up",
+              "Variable": "sim/autopilot/vertical_speed_up",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
@@ -314,7 +340,7 @@
               "ConditionIsCustom": true
             },
             {
-              "Variable": "sim/autopilot/nose_down",
+              "Variable": "sim/autopilot/vertical_speed_down",
               "Value": "",
               "VariableIsCustom": false,
               "VariableBoundaries": {
