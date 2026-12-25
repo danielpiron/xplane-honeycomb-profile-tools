@@ -729,21 +729,6 @@
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/autopilot_on",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/autopilot/autopilot2_on",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/autopilot/autopilot3_on",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
           "Condition": "AirbusFBW/AP1Engage",
           "ConditionValue": "1",
           "ConditionIsCustom": true
