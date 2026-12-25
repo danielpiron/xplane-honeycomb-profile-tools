@@ -2,7 +2,7 @@
   "Version": 1,
   "SaveName": "a319",
   "Data": [
-    {
+   {
       "ButtonNumber": 0,
       "PressEvent": [
         {
@@ -38,6 +38,19 @@
               },
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "VS",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "AirbusFBW/PushSPDSel",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
               "ConditionIsCustom": true
             }
           ],
@@ -107,6 +120,19 @@
               },
               "Condition": "INT:FCU_SELECTOR, string",
               "ConditionValue": "VS",
+              "ConditionIsCustom": true
+            },
+            {
+              "Variable": "AirbusFBW/PullSPDSel",
+              "Value": "",
+              "VariableIsCustom": false,
+              "VariableBoundaries": {
+                "MinValue": "",
+                "MaxValue": "",
+                "Clamp": false
+              },
+              "Condition": "INT:FCU_SELECTOR, string",
+              "ConditionValue": "IAS",
               "ConditionIsCustom": true
             }
           ],
