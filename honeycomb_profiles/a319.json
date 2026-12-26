@@ -755,6 +755,23 @@
     },
     {
       "ByteIndex": 1,
+      "BitIndex": 3,
+      "ConditionLogic": "AND",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/EngineReverserDeloymentArray:0",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/EngineReverserDeloymentArray:1",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
       "BitIndex": 4,
       "ConditionLogic": "OR",
       "Conditions": [
