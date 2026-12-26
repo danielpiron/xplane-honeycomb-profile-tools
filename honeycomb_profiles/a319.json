@@ -727,11 +727,16 @@
     {
       "ByteIndex": 1,
       "BitIndex": 1,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
           "Condition": "AirbusFBW/APLateralMode",
           "ConditionValue": "=2",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/APLateralMode",
+          "ConditionValue": "=7",
           "ConditionIsCustom": false
         }
       ]
