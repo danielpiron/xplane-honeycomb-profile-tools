@@ -701,6 +701,112 @@
   ],
   "LEDs": [
     {
+      "ByteIndex": 0,
+      "BitIndex": 0,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "sim/cockpit2/electrical/bus_volts:0",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 0,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/APLateralMode",
+          "ConditionValue": "=101",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 1,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/LOCilluminated",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 2,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/APPRilluminated",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 4,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/APVerticalMode",
+          "ConditionValue": "=104",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 5,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/APVerticalMode",
+          "ConditionValue": "=107",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 6,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/APVerticalMode",
+          "ConditionValue": "=101",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/APVerticalMode",
+          "ConditionValue": "=102",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 1,
+      "BitIndex": 7,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/AP1Engage",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/AP2Engage",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
       "ByteIndex": 2,
       "BitIndex": 0,
       "ConditionLogic": "OR",
@@ -708,12 +814,12 @@
         {
           "Condition": "AirbusFBW/LeftGearInd",
           "ConditionValue": "=2",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/LeftGearInd",
           "ConditionValue": "=3",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -725,12 +831,12 @@
         {
           "Condition": "AirbusFBW/LeftGearInd",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/LeftGearInd",
           "ConditionValue": "=3",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -742,12 +848,12 @@
         {
           "Condition": "AirbusFBW/NoseGearInd",
           "ConditionValue": "=2",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/NoseGearInd",
           "ConditionValue": "=3",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -759,29 +865,12 @@
         {
           "Condition": "AirbusFBW/NoseGearInd",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/NoseGearInd",
           "ConditionValue": "=3",
-          "ConditionIsCustom": true
-        }
-      ]
-    },
-    {
-      "ByteIndex": 2,
-      "BitIndex": 5,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "AirbusFBW/RightGearInd",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/RightGearInd",
-          "ConditionValue": "=3",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -793,80 +882,29 @@
         {
           "Condition": "AirbusFBW/RightGearInd",
           "ConditionValue": "=2",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/RightGearInd",
           "ConditionValue": "=3",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         }
       ]
     },
     {
-      "ByteIndex": 3,
+      "ByteIndex": 2,
       "BitIndex": 5,
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "AirbusFBW/MasterCaut",
-          "ConditionValue": "1",
-          "ConditionIsCustom": true
-        }
-      ]
-    },
-    {
-      "ByteIndex": 4,
-      "BitIndex": 1,
-      "ConditionLogic": "",
-      "Conditions": [
-        {
-          "Condition": "sim/flightmodel/controls/parkbrake",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 3,
-      "BitIndex": 3,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:0",
+          "Condition": "AirbusFBW/RightGearInd",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "sim/cockpit2/engine/actuators/starter_hit:1",
-          "ConditionValue": "=1",
+          "Condition": "AirbusFBW/RightGearInd",
+          "ConditionValue": "=3",
           "ConditionIsCustom": false
-        },
-        {
-          "Condition": "AirbusFBW/ENGModeSwitch",
-          "ConditionValue": "=2",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/ENGModeSwitch",
-          "ConditionValue": "2",
-          "ConditionIsCustom": true
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 7,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "AirbusFBW/AP1Engage",
-          "ConditionValue": "1",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/AP2Engage",
-          "ConditionValue": "1",
-          "ConditionIsCustom": true
         }
       ]
     },
@@ -877,8 +915,8 @@
       "Conditions": [
         {
           "Condition": "AirbusFBW/MasterWarn",
-          "ConditionValue": "1",
-          "ConditionIsCustom": true
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -889,8 +927,8 @@
       "Conditions": [
         {
           "Condition": "AirbusFBW/APUOnFire",
-          "ConditionValue": "1",
-          "ConditionIsCustom": true
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
         },
         {
           "Condition": "sim/flightmodel2/engines/is_on_fire:0",
@@ -971,17 +1009,39 @@
         {
           "Condition": "AirbusFBW/WAISwitch",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/ENG1AISwitch",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/ENG2AISwitch",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 3,
+      "BitIndex": 3,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "sim/cockpit2/engine/actuators/starter_hit:0",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "sim/cockpit2/engine/actuators/starter_hit:1",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/ENGModeSwitch",
+          "ConditionValue": "=2",
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -993,7 +1053,19 @@
         {
           "Condition": "AirbusFBW/APUMaster",
           "ConditionValue": "=1",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 3,
+      "BitIndex": 5,
+      "ConditionLogic": "",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/MasterCaut",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
         }
       ]
     },
@@ -1023,152 +1095,15 @@
     },
     {
       "ByteIndex": 4,
-      "BitIndex": 0,
-      "ConditionLogic": "",
-      "Conditions": []
-    },
-    {
-      "ByteIndex": 4,
-      "BitIndex": 3,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:0",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/CargoDoorArray:0",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/CargoDoorArray:1",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/CargoDoorArray:2",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/CargoDoorArray:3",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:1",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:2",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:3",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:4",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:5",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:6",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        },
-        {
-          "Condition": "AirbusFBW/PaxDoorArray:7",
-          "ConditionValue": ">0",
-          "ConditionIsCustom": true
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 0,
-      "ConditionLogic": "",
-      "Conditions": [
-        {
-          "Condition": "sim/cockpit2/autopilot/heading_mode",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 4,
-      "ConditionLogic": "",
-      "Conditions": [
-        {
-          "Condition": "sim/cockpit2/autopilot/altitude_mode",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 2,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "sim/cockpit2/autopilot/approach_status",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "sim/cockpit2/autopilot/approach_status",
-          "ConditionValue": "=2",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
       "BitIndex": 1,
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/nav_status",
+          "Condition": "sim/flightmodel/controls/parkbrake",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 3,
-      "ConditionLogic": "OR",
-      "Conditions": [
-        {
-          "Condition": "AirbusFBW/EngineReverserDeloymentArray:0",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        },
-        {
-          "Condition": "AirbusFBW/EngineReverserDeloymentArray:1",
-          "ConditionValue": "=1",
-          "ConditionIsCustom": false
-        }
-      ]
-    },
-    {
-      "ByteIndex": 1,
-      "BitIndex": 5,
-      "ConditionLogic": "",
-      "Conditions": []
     },
     {
       "ByteIndex": 4,
@@ -1178,12 +1113,79 @@
         {
           "Condition": "AirbusFBW/BatVolts:0",
           "ConditionValue": "<25",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
         },
         {
           "Condition": "AirbusFBW/BatVolts:1",
           "ConditionValue": "<25",
-          "ConditionIsCustom": true
+          "ConditionIsCustom": false
+        }
+      ]
+    },
+    {
+      "ByteIndex": 4,
+      "BitIndex": 3,
+      "ConditionLogic": "OR",
+      "Conditions": [
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:0",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/CargoDoorArray:0",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/CargoDoorArray:1",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/CargoDoorArray:2",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/CargoDoorArray:3",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:1",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:2",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:3",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:4",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:5",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:6",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "AirbusFBW/PaxDoorArray:7",
+          "ConditionValue": ">0",
+          "ConditionIsCustom": false
         }
       ]
     }
