@@ -730,8 +730,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "AirbusFBW/LOCilluminated",
-          "ConditionValue": "=1",
+          "Condition": "AirbusFBW/APLateralMode",
+          "ConditionValue": "=2",
           "ConditionIsCustom": false
         }
       ]
@@ -751,8 +751,13 @@
     {
       "ByteIndex": 1,
       "BitIndex": 4,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
+        {
+          "Condition": "AirbusFBW/APVerticalMode",
+          "ConditionValue": "=103",
+          "ConditionIsCustom": false
+        },
         {
           "Condition": "AirbusFBW/APVerticalMode",
           "ConditionValue": "=104",
