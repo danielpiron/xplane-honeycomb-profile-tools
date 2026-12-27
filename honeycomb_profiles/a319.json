@@ -1114,18 +1114,18 @@
       "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "AirbusFBW/HydPumpArray:0",
-          "ConditionValue": "=2",
+          "Condition": "AirbusFBW/HydSysPressArray:0",
+          "ConditionValue": "<1450",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "AirbusFBW/HydPumpArray:1",
-          "ConditionValue": "=2",
+          "Condition": "AirbusFBW/HydSysPressArray:1",
+          "ConditionValue": "<1450",
           "ConditionIsCustom": false
         },
         {
-          "Condition": "AirbusFBW/HydPumpArray:2",
-          "ConditionValue": "=2",
+          "Condition": "AirbusFBW/HydSysPressArray:2",
+          "ConditionValue": "<1450",
           "ConditionIsCustom": false
         }
       ]
