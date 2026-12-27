@@ -713,10 +713,15 @@
         {
             "ByteIndex": 2,
             "BitIndex": 6,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/annunciators/master_warning",
+                    "Condition": "DWSim/ATR_Series/lit/front/133vm/warn/masterWarn",
+                    "ConditionValue": "=1",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/front/134vm/warn/masterWarn",
                     "ConditionValue": "=1",
                     "ConditionIsCustom": false
                 }
@@ -850,10 +855,15 @@
         {
             "ByteIndex": 3,
             "BitIndex": 5,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/annunciators/master_caution",
+                    "Condition": "DWSim/ATR_Series/lit/front/133vm/caut/masterCaut",
+                    "ConditionValue": "=1",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/front/134vm/caut/masterCaut",
                     "ConditionValue": "=1",
                     "ConditionIsCustom": false
                 }
