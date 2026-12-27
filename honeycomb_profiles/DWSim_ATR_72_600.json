@@ -752,56 +752,14 @@
         {
             "ByteIndex": 3,
             "BitIndex": 0,
-            "ConditionLogic": "OR",
-            "Conditions": [
-                {
-                    "Condition": "sim/cockpit2/annunciators/oil_pressure_low:0",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/oil_pressure_low:1",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/oil_pressure_low:2",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/oil_pressure_low:3",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                }
-            ]
+            "ConditionLogic": "",
+            "Conditions": []
         },
         {
             "ByteIndex": 3,
             "BitIndex": 1,
-            "ConditionLogic": "OR",
-            "Conditions": [
-                {
-                    "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:0",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:1",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:2",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/annunciators/fuel_pressure_low:3",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                }
-            ]
+            "ConditionLogic": "",
+            "Conditions": []
         },
         {
             "ByteIndex": 3,
@@ -917,30 +875,13 @@
             "ByteIndex": 3,
             "BitIndex": 7,
             "ConditionLogic": "",
-            "Conditions": [
-                {
-                    "Condition": "sim/cockpit/warnings/annunciators/hydraulic_pressure",
-                    "ConditionValue": "=1",
-                    "ConditionIsCustom": false
-                }
-            ]
+            "Conditions": []
         },
         {
             "ByteIndex": 4,
             "BitIndex": 0,
             "ConditionLogic": "OR",
-            "Conditions": [
-                {
-                    "Condition": "sim/cockpit2/fuel/transfer_pump_left",
-                    "ConditionValue": "=2",
-                    "ConditionIsCustom": false
-                },
-                {
-                    "Condition": "sim/cockpit2/fuel/transfer_pump_right",
-                    "ConditionValue": "=2",
-                    "ConditionIsCustom": false
-                }
-            ]
+            "Conditions": []
         },
         {
             "ByteIndex": 4,
