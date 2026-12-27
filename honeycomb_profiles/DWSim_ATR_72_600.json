@@ -806,11 +806,46 @@
         {
             "ByteIndex": 3,
             "BitIndex": 2,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/annunciators/pitot_heat",
-                    "ConditionValue": "=0",
+                    "Condition": "DWSim/ATR_Series/lit/overhead/antiIcing/prop1/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/antiIcing/prop2/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/antiIcing/rudLElev/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/antiIcing/ailRElev/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/antiIcing/sideWindows/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/deIcing/eng1/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/deIcing/eng2/on",
+                    "ConditionValue": ">0.5",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/lit/overhead/deIcing/airframe/on",
+                    "ConditionValue": ">0.5",
                     "ConditionIsCustom": false
                 }
             ]
