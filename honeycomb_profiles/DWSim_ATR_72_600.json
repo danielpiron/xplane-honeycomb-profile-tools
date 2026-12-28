@@ -530,11 +530,16 @@
         {
             "ByteIndex": 1,
             "BitIndex": 0,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/heading_mode",
-                    "ConditionValue": "1",
+                    "Condition": "DWSim/ATR_Series/afcs/fma_lat_active",
+                    "ConditionValue": "HDG HOLD",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_lat_active",
+                    "ConditionValue": "HDG SEL",
                     "ConditionIsCustom": false
                 }
             ]
@@ -542,11 +547,16 @@
         {
             "ByteIndex": 1,
             "BitIndex": 1,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/nav_status",
-                    "ConditionValue": ">=1",
+                    "Condition": "DWSim/ATR_Series/afcs/fma_lat_armed",
+                    "ConditionValue": "LOC",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_lat_active",
+                    "ConditionValue": "LOC",
                     "ConditionIsCustom": false
                 }
             ]
@@ -554,11 +564,21 @@
         {
             "ByteIndex": 1,
             "BitIndex": 2,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/approach_status",
-                    "ConditionValue": ">=1",
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_armed",
+                    "ConditionValue": "GS",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "GS",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "GS*",
                     "ConditionIsCustom": false
                 }
             ]
@@ -578,11 +598,21 @@
         {
             "ByteIndex": 1,
             "BitIndex": 4,
-            "ConditionLogic": "",
+            "ConditionLogic": "OR",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/altitude_hold_status",
-                    "ConditionValue": ">=1",
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "ALT*",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "ALT",
+                    "ConditionIsCustom": false
+                },
+                {
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "ALT HOLD",
                     "ConditionIsCustom": false
                 }
             ]
@@ -605,8 +635,8 @@
             "ConditionLogic": "",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/speed_status",
-                    "ConditionValue": ">=1",
+                    "Condition": "DWSim/ATR_Series/afcs/fma_vert_active",
+                    "ConditionValue": "IAS",
                     "ConditionIsCustom": false
                 }
             ]
@@ -617,7 +647,7 @@
             "ConditionLogic": "",
             "Conditions": [
                 {
-                    "Condition": "sim/cockpit2/autopilot/servos_on",
+                    "Condition": "DWSim/ATR_Series/afcs/ap_engaged",
                     "ConditionValue": "=1",
                     "ConditionIsCustom": false
                 }
