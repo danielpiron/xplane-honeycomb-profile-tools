@@ -135,7 +135,7 @@
     {
       "ButtonNumber": 13,
       "PressEvent": [
-            {
+        {
           "Variables": [],
           "Variable": "",
           "Value": "",
@@ -584,14 +584,14 @@
         }
       ]
     },
-    {
+{
       "ByteIndex": 1,
       "BitIndex": 0,
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/heading_mode",
-          "ConditionValue": "1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpHdgHOLD",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -602,8 +602,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/nav_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpLNAV",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -614,8 +614,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/approach_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpAPP",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -626,8 +626,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/backcourse_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpLOC",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -638,8 +638,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/altitude_hold_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpAltHOLD",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -650,8 +650,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/vvi_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpVS",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -662,8 +662,8 @@
       "ConditionLogic": "",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/speed_status",
-          "ConditionValue": ">=1",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpFLCH",
+          "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
       ]
@@ -671,10 +671,15 @@
     {
       "ByteIndex": 1,
       "BitIndex": 7,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/autopilot/servos_on",
+          "Condition": "1-sim/ckpt/lampsGlow/mcpCaptAP",
+          "ConditionValue": "=1",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/ckpt/lampsGlow/mcpFoAP",
           "ConditionValue": "=1",
           "ConditionIsCustom": false
         }
