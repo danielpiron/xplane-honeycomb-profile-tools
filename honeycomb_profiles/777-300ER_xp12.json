@@ -584,7 +584,7 @@
         }
       ]
     },
-{
+    {
       "ByteIndex": 1,
       "BitIndex": 0,
       "ConditionLogic": "",
@@ -775,11 +775,16 @@
     {
       "ByteIndex": 2,
       "BitIndex": 6,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_warning",
-          "ConditionValue": "=1",
+          "Condition": "1-sim/ckpt/lamps/cptWARNING",
+          "ConditionValue": ">0.0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/ckpt/lamps/foWARNING",
+          "ConditionValue": ">0.0",
           "ConditionIsCustom": false
         }
       ]
@@ -919,11 +924,16 @@
     {
       "ByteIndex": 3,
       "BitIndex": 5,
-      "ConditionLogic": "",
+      "ConditionLogic": "OR",
       "Conditions": [
         {
-          "Condition": "sim/cockpit2/annunciators/master_caution",
-          "ConditionValue": "=1",
+          "Condition": "1-sim/ckpt/lamps/cptCAUTION",
+          "ConditionValue": ">0.0",
+          "ConditionIsCustom": false
+        },
+        {
+          "Condition": "1-sim/ckpt/lamps/foCAUTION",
+          "ConditionValue": ">0.0",
           "ConditionIsCustom": false
         }
       ]
